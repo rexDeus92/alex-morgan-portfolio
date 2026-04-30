@@ -1,6 +1,10 @@
 # Alex Morgan - Portfolio Website 🚀
 
+[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-181717?style=for-the-badge&logo=github)](https://rexdeus92.github.io/alex-morgan-portfolio)
+
 A modern, responsive portfolio website for a frontend web developer. Features a sleek dark theme with teal accents, smooth animations, and a professional layout showcasing skills, projects, and contact information.
+
+**🌐 Live Demo:** [https://rexdeus92.github.io/alex-morgan-portfolio](https://rexdeus92.github.io/alex-morgan-portfolio)
 
 ## ✨ Features
 
